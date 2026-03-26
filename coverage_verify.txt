@@ -1,0 +1,295 @@
+﻿
+> cdc-export-system@1.0.0 test
+> jest --coverage --detectOpenHandles --forceExit --coverage --no-cache
+
+node.exe : PASS 
+tests/exports.test.js (5.992 
+s)
+At line:1 char:1
++ & "C:\Program 
+Files\nodejs/node.exe" 
+"C:\Users\JAYANTHI 
+SRIKAR\AppDat ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+~~~~~~~~~~~~~
+    + CategoryInfo           
+   : NotSpecified: (PASS te  
+  sts/exports.test.js (5.9   
+ 92 s):String) [], Remote    
+Exception
+    + FullyQualifiedErrorId  
+   : NativeCommandError
+ 
+PASS 
+tests/exportService.test.js
+  ΓùÅ Console
+
+    console.log
+      {"event":"Export job st
+arted","jobId":"job-1","consu
+merId":"consumer-1","exportTy
+pe":"full","timestamp":"2026-
+03-26T03:23:04.353Z"}
+
+      at log (src/services/ex
+portService.js:9:11)
+
+    console.log
+      {"event":"Export job co
+mpleted","jobId":"job-1","row
+sExported":1,"duration":13,"t
+imestamp":"2026-03-26T03:23:0
+4.365Z"}
+
+      at log (src/services/ex
+portService.js:93:13)
+
+    console.log
+      {"event":"Export job st
+arted","jobId":"job-2","consu
+merId":"consumer-2","exportTy
+pe":"incremental","timestamp"
+:"2026-03-26T03:23:04.379Z"}
+
+      at log (src/services/ex
+portService.js:9:11)
+
+    console.log
+      {"event":"Export job co
+mpleted","jobId":"job-2","row
+sExported":1,"duration":2,"ti
+mestamp":"2026-03-26T03:23:04
+.381Z"}
+
+      at log (src/services/ex
+portService.js:93:13)
+
+    console.log
+      {"event":"Export job st
+arted","jobId":"job-3","consu
+merId":"consumer-3","exportTy
+pe":"delta","timestamp":"2026
+-03-26T03:23:04.389Z"}
+
+      at log (src/services/ex
+portService.js:9:11)
+
+    console.log
+      {"event":"Export job co
+mpleted","jobId":"job-3","row
+sExported":1,"duration":1,"ti
+mestamp":"2026-03-26T03:23:04
+.390Z"}
+
+      at log (src/services/ex
+portService.js:93:13)
+
+    console.log
+      {"event":"Export job st
+arted","jobId":"job-4","consu
+merId":"consumer-1","exportTy
+pe":"full","timestamp":"2026-
+03-26T03:23:04.396Z"}
+
+      at log (src/services/ex
+portService.js:9:11)
+
+    console.error
+      Error: DB Error
+          at 
+Object.<anonymous> 
+(C:\Users\JAYANTHI SRIKAR\Des
+ktop\GPP\tests\exportService.
+test.js:83:40)
+          at 
+Promise.then.completed 
+(C:\Users\JAYANTHI SRIKAR\Des
+ktop\GPP\node_modules\jest-ci
+rcus\build\utils.js:298:28)
+          at new Promise 
+(<anonymous>)
+          at 
+callAsyncCircusFn 
+(C:\Users\JAYANTHI SRIKAR\Des
+ktop\GPP\node_modules\jest-ci
+rcus\build\utils.js:231:10)
+          at _callCircusTest 
+(C:\Users\JAYANTHI SRIKAR\Des
+ktop\GPP\node_modules\jest-ci
+rcus\build\run.js:316:40)
+          at _runTest 
+(C:\Users\JAYANTHI SRIKAR\Des
+ktop\GPP\node_modules\jest-ci
+rcus\build\run.js:252:3)
+          at 
+_runTestsForDescribeBlock 
+(C:\Users\JAYANTHI SRIKAR\Des
+ktop\GPP\node_modules\jest-ci
+rcus\build\run.js:126:9)
+          at 
+_runTestsForDescribeBlock 
+(C:\Users\JAYANTHI SRIKAR\Des
+ktop\GPP\node_modules\jest-ci
+rcus\build\run.js:121:9)
+          at run 
+(C:\Users\JAYANTHI SRIKAR\Des
+ktop\GPP\node_modules\jest-ci
+rcus\build\run.js:71:3)
+          at runAndTransformR
+esultsToJestFormat 
+(C:\Users\JAYANTHI SRIKAR\Des
+ktop\GPP\node_modules\jest-ci
+rcus\build\legacy-code-todo-r
+ewrite\jestAdapterInit.js:122
+:21)
+          at jestAdapter 
+(C:\Users\JAYANTHI SRIKAR\Des
+ktop\GPP\node_modules\jest-ci
+rcus\build\legacy-code-todo-r
+ewrite\jestAdapter.js:79:19)
+          at runTestInternal 
+(C:\Users\JAYANTHI SRIKAR\Des
+ktop\GPP\node_modules\jest-ru
+nner\build\runTest.js:367:16)
+          at runTest 
+(C:\Users\JAYANTHI SRIKAR\Des
+ktop\GPP\node_modules\jest-ru
+nner\build\runTest.js:444:34)
+
+    [0m [90m 101 |[39m   
+} [36mcatch[39m (error) {
+     [90m 102 |[39m     
+[36mif[39m (client) {
+    
+[31m[1m>[22m[39m[90m 
+103 |[39m       
+[36mawait[39m client[33m.
+[39mquery([32m'ROLLBACK'[39
+m)[33m.[39m[36mcatch[39m(
+e [33m=>[39m console[33m.
+[39merror(e))[33m;[39m
+     [90m     |[39m        
+                             
+                    
+[31m[1m^[22m[39m
+     [90m 104 |[39m     }
+     [90m 105 |[39m     con
+sole[33m.[39merror([33mJSO
+N[39m[33m.[39mstringify({
+     [90m 106 |[39m       
+event[33m:[39m 
+[32m'Export job 
+failed'[39m[33m,[39m[0m
+
+      at error (src/services/
+exportService.js:103:57)
+      at runExport (src/servi
+ces/exportService.js:103:7)
+      at Object.<anonymous> (
+tests/exportService.test.js:8
+5:5)
+
+    console.error
+      {"event":"Export job fa
+iled","jobId":"job-4","error"
+:"DB Error","timestamp":"2026
+-03-26T03:23:04.427Z"}
+
+    [0m [90m 103 |[39m    
+   [36mawait[39m client[33
+m.[39mquery([32m'ROLLBACK'
+[39m)[33m.[39m[36mcatch[3
+9m(e [33m=>[39m console[33
+m.[39merror(e))[33m;[39m
+     [90m 104 |[39m     }
+    
+[31m[1m>[22m[39m[90m 
+105 |[39m     console[33m.
+[39merror([33mJSON[39m[33m
+.[39mstringify({
+     [90m     |[39m        
+     [31m[1m^[22m[39m
+     [90m 106 |[39m       
+event[33m:[39m 
+[32m'Export job 
+failed'[39m[33m,[39m
+     [90m 107 |[39m       
+jobId[33m,[39m
+     [90m 108 |[39m       
+error[33m:[39m error[33m.
+[39mmessage[33m,[39m[0m
+
+      at error (src/services/
+exportService.js:105:13)
+      at Object.<anonymous> (
+tests/exportService.test.js:8
+5:5)
+
+    console.log
+      {"event":"Export job st
+arted","jobId":"job-5","consu
+merId":"consumer-x","exportTy
+pe":"full","timestamp":"2026-
+03-26T03:23:04.433Z"}
+
+      at log (src/services/ex
+portService.js:9:11)
+
+    console.error
+      {"event":"Export job fa
+iled","jobId":"job-5","error"
+:"Connection failed","timesta
+mp":"2026-03-26T03:23:04.435Z
+"}
+
+    [0m [90m 103 |[39m    
+   [36mawait[39m client[33
+m.[39mquery([32m'ROLLBACK'
+[39m)[33m.[39m[36mcatch[3
+9m(e [33m=>[39m console[33
+m.[39merror(e))[33m;[39m
+     [90m 104 |[39m     }
+    
+[31m[1m>[22m[39m[90m 
+105 |[39m     console[33m.
+[39merror([33mJSON[39m[33m
+.[39mstringify({
+     [90m     |[39m        
+     [31m[1m^[22m[39m
+     [90m 106 |[39m       
+event[33m:[39m 
+[32m'Export job 
+failed'[39m[33m,[39m
+     [90m 107 |[39m       
+jobId[33m,[39m
+     [90m 108 |[39m       
+error[33m:[39m error[33m.
+[39mmessage[33m,[39m[0m
+
+      at error (src/services/
+exportService.js:105:13)
+      at Object.<anonymous> (
+tests/exportService.test.js:9
+4:5)
+
+-------------------|---------|----------|---------|---------|-------------------
+File               | % Stmts | % Branch | % Funcs | % Lines | Uncovered Line #s 
+-------------------|---------|----------|---------|---------|-------------------
+All files          |   97.24 |    78.12 |    90.9 |   98.11 |                   
+ src               |   88.23 |       75 |      50 |   88.23 |                   
+  db.js            |     100 |      100 |     100 |     100 |                   
+  index.js         |   84.61 |       75 |      50 |   84.61 | 19-20             
+ src/routes        |     100 |      100 |     100 |     100 |                   
+  exports.js       |     100 |      100 |     100 |     100 |                   
+ src/services      |   98.18 |       75 |     100 |     100 |                   
+  exportService.js |   98.18 |       75 |     100 |     100 | 42-81             
+-------------------|---------|----------|---------|---------|-------------------
+
+Test Suites: 2 passed, 2 
+total
+Tests:       13 passed, 13 
+total
+Snapshots:   0 total
+Time:        7.308 s
+Ran all test suites.

@@ -14,11 +14,12 @@ async function runExport(consumerId, jobId, outputFilename, exportType) {
     timestamp: new Date().toISOString()
   }));
 
-  const client = await pool.connect();
-  const outputPath = path.join(__dirname, '../../output', outputFilename);
-  const stream = fs.createWriteStream(outputPath);
-  
+  let client;
   try {
+    client = await pool.connect();
+    const outputPath = path.join(__dirname, '../../output', outputFilename);
+    const stream = fs.createWriteStream(outputPath);
+    
     let queryText = '';
     let queryParams = [];
     let lastExportedAt = '1970-01-01T00:00:00.000Z';
@@ -108,7 +109,9 @@ async function runExport(consumerId, jobId, outputFilename, exportType) {
       timestamp: new Date().toISOString()
     }));
   } finally {
-    client.release();
+    if (client) {
+      client.release();
+    }
   }
 }
 
